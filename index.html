@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Moiz Ali, AI &amp; Automation Engineer. If it removes a manual step from something that matters, I build it."
+    />
+    <meta name="theme-color" content="#eceded" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Moiz Ali, AI &amp; Automation Engineer" />
+    <meta property="og:description" content="One line of ink draws the whole story." />
+    <!-- social networks need a full https:// address here once the page has a domain -->
+    <meta property="og:image" content="/social.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The name Moiz Ali written in one brush stroke on handmade paper" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Moiz Ali, AI &amp; Automation Engineer</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='2' y='2' width='28' height='28' rx='2.5' fill='%23c2301c'/><path d='M7 24V9l5 9 5-9v15M19 24l4-15 4 15M20.5 19h5' fill='none' stroke='%23fff' stroke-width='2.2'/></svg>"
+    />
+    <script>
+      try {
+        if (
+          !matchMedia('(prefers-reduced-motion: reduce)').matches &&
+          window.WebGL2RenderingContext &&
+          !/[?&]still/.test(location.search)
+        )
+          document.documentElement.classList.add('live');
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#contact">Skip to contact</a>
+    <canvas id="stage" aria-hidden="true"></canvas>
+    <main>
+      <section class="beat" data-beat="hero">
+        <h1>Moiz Ali</h1>
+        <p class="role">AI &amp; Automation Engineer</p>
+        <p>If it removes a manual step from something that matters, I build it.</p>
+      </section>
+      <section class="beat" data-beat="devlens">
+        <h2>Ask a codebase a question</h2>
+        <p>
+          DevLens finds the 8 closest pieces of code, then answers with the file and the lines. It is our final-year
+          team project, in progress.
+        </p>
+        <p class="fact">Where does yt-dlp decide the output file name?</p>
+        <p class="small">
+          Real answer from our <a href="https://lens.moiz-ali.dev">live demo</a>, 26 December 2026. yt-dlp is about
+          120,000 lines.
+        </p>
+      </section>
+      <section class="beat" data-beat="calls">
+        <h2>A conversation becomes a task list</h2>
+        <p>
+          Claude reads the call and pulls out the action items. A second pass checks each one against the real task
+          list, and any task id that does not exist is dropped.
+        </p>
+        <p class="fact">Then the tasks are filed</p>
+      </section>
+      <section class="beat" data-beat="rules">
+        <h2>Rules decide, then AI writes</h2>
+        <p>I built a compliance assistant for a client in Discord. Fixed rules classify the case first.</p>
+        <p class="fact">Only then does AI write the case report, the appeal draft and the evidence checklist</p>
+      </section>
+      <section class="beat" data-beat="agents">
+        <h2>Agents that practise first</h2>
+        <p>
+          AI agents help me run the automation platform. They try a dry run, back up before they write, and log every
+          change.
+        </p>
+        <p class="fact">274 incident and change logs, counted November 2026</p>
+      </section>
+      <section class="beat" data-beat="reviews">
+        <h2>A million reviews, read for feeling</h2>
+        <p>A university project: about 1 million Amazon phone reviews sorted into positive, neutral and negative.</p>
+        <p class="fact">Down to battery, camera, screen and price</p>
+      </section>
+      <section class="beat" data-beat="loop">
+        <h2>And it keeps running</h2>
+        <p>
+          Failed replies are retried every 10 minutes, up to 3 times. Databank, a searchable company database, went from
+          29,184 companies in June 2026 to 393,836 in November 2026.
+        </p>
+        <p class="fact">136 live n8n workflows, counted November 2026</p>
+      </section>
+      <section class="beat" data-beat="contact" id="contact">
+        <h2>Drop me a line</h2>
+        <p>Email me, or book a 30 minute call.</p>
+        <p class="links">
+          <a class="main" href="mailto:moizpriv47@gmail.com">moizpriv47@gmail.com</a
+          ><a href="https://calendly.com/moizpriv47/30min">Book a call</a
+          ><a href="https://www.linkedin.com/in/automoiz">LinkedIn</a
+          ><a href="https://github.com/moizali-devs">GitHub</a>
+        </p>
+      </section>
+    </main>
+    <div id="labels">
+      <div data-l="answer" class="answer">
+        <b>YoutubeDL.prepare_outtmpl</b><span>yt_dlp/YoutubeDL.py</span><span>lines 1257 to 1486</span>
+      </div>
+      <div data-l="n0">FileDownloader.ytdl_filename</div>
+      <div data-l="n1">Aria2cFD._make_cmd</div>
+      <div data-l="n2">_get_exe_version_output</div>
+      <div data-l="n3">YoutubeDL.parse_outtmpl</div>
+      <div data-l="n4">FragmentFD.__do_ytdl_file</div>
+      <div data-l="n5">FragmentFD._write_ytdl_file</div>
+      <div data-l="n6">Aria2cFD._call_downloader</div>
+      <div data-l="example">Example</div>
+      <div data-l="nomatch">no such task, dropped</div>
+      <div data-l="dry">1. dry run, in water</div>
+      <div data-l="backup">2. backup, pressed</div>
+      <div data-l="write">3. the change, in ink</div>
+      <div data-l="logs">One mark for each of the 274 logs</div>
+      <div data-l="pos">positive</div>
+      <div data-l="neu">neutral</div>
+      <div data-l="neg">negative</div>
+      <div data-l="june" class="pool"><b>29,184</b><span>June 2026</span></div>
+      <div data-l="nov" class="pool on">
+        <b>393,836</b><span>companies,<br />November 2026</span>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

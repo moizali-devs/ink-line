@@ -1,0 +1,7 @@
+node_modules/
+dist/
+shots/
+bake/out/
+__pycache__/
+*.log
+.DS_Store
